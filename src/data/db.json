@@ -1,0 +1,62 @@
+{
+  "name": "placeholder_db",
+  "label": "Placeholder Database",
+  "tables": [
+    {
+      "name": "users",
+      "label": "Users",
+      "columns": [
+        {
+          "name": "id",
+          "label": "ID",
+          "type": "int",
+          "mandatory": true,
+          "display": false
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "string",
+          "mandatory": true,
+          "display": true
+        },
+        {
+          "name": "createdAt",
+          "label": "Created At",
+          "type": "date",
+          "mandatory": true,
+          "display": true
+        }
+      ]
+    },
+    {
+      "name": "posts",
+      "label": "Posts",
+      "columns": [
+        {
+          "name": "id",
+          "label": "ID",
+          "type": "int",
+          "mandatory": true,
+          "display": false
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "type": "string",
+          "mandatory": true,
+          "display": true
+        },
+        {
+          "name": "authorId",
+          "label": "Author",
+          "type": "reference",
+          "referenceTable": "users",
+          "referenceFilter": null,
+          "mandatory": true,
+          "display": true
+        }
+      ]
+    }
+  ]
+}
